@@ -93,5 +93,5 @@ Each leg is matched on its own `route_id` when the adjacency table maps its trai
 | G_RMS recomputed independently from raw points | Max difference 1e-16 |
 | Synthetic segments (straight, gentle curve, half curve, sharp curve) | HCBI and MAC match the reference values |
 | Gradient sign on reversed directions (A→B vs B→A) | Correlation 0.9995 with the negated value |
-| Tunnel and bridge points vs open track, mean $|k_v|$ | 0.20×, consistent with interpolated elevation |
+| Tunnel and bridge points vs open track, mean $\lvert k_v \rvert$ | 0.20×, consistent with interpolated elevation |
 | Brenner Pass line | GBI and the rolling extreme rank high near the summit, as expected for a mountain crossing |
