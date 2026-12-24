@@ -4,7 +4,7 @@ Segment-level curvature and gradient burden indices for the Italian national rai
 
 ## Output
 
-`outputs/HCBI_index.csv`: one row per directed segment, 28 columns.
+`outputs/HCBI_index.csv`: one row per directed segment, 28 columns. Output files are not stored in the repository; the pipeline writes them to the outputs folder.
 
 | Count | Value |
 |---|---|
@@ -22,6 +22,14 @@ Formulas, constants and their sources are in [METHODOLOGY.md](METHODOLOGY.md).
 - **Track geometry:** national track library of 16,571,971 points at 10 m spacing over 10,747 directed segments, built from the Geofabrik OpenStreetMap extract for Italy, with SRTM GL1 elevation cross-checked against Copernicus GLO-30.
 
 The data is not in the repository. [data/README.md](data/README.md) lists every file and where it comes from.
+
+### Data credits
+
+© OpenStreetMap contributors. OpenStreetMap data is available under the Open Database License (ODbL): https://www.openstreetmap.org/copyright
+
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+The MIT License in this repository covers the code only. The data keep their own licenses.
 
 ## Pipeline
 
